@@ -1,3 +1,6 @@
+<div align="center">
+
+<img src="profile.jpg" alt="Profile Photo of Miss Nang Hsai Hsai Nom Kham" width="150">
 
 # MISS NANG HSAI HSAI NOM KHAM
 
@@ -5,6 +8,8 @@
 
 Chiang Mai, Thailand  
 Email: aysyy25@gmail.com
+
+</div>
 
 ---
 
